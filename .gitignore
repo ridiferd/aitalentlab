@@ -4,4 +4,3 @@ obj/
 *.user
 .env
 scripts/set-env.local.ps1
-*.msix
