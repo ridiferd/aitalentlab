@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Katetigama.AiLab.Core</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- OpenAI .NET SDK: klien untuk semua endpoint yang kompatibel OpenAI -->
+    <PackageReference Include="OpenAI" Version="2.*" />
+    <!-- Microsoft.Extensions.AI: abstraksi IChatClient, tool calling, structured output, embeddings (sesi 2) -->
+    <PackageReference Include="Microsoft.Extensions.AI" Version="10.*-*" />
+    <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="10.*-*" />
+  </ItemGroup>
+
+</Project>

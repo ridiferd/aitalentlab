@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>AsistenSdm</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Katetigama.AiLab.Core\Katetigama.AiLab.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Dokumen kebijakan disalin ke folder output agar bisa dibaca saat runtime -->
+    <None Include="data\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="AsistenSdm.Tests" />
+  </ItemGroup>
+
+</Project>

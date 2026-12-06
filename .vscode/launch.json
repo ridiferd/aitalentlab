@@ -1,0 +1,241 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "01 Hello (Foundry cloud)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/01-HelloFoundry/bin/Debug/net10.0/HelloFoundry.dll",
+      "args": [
+        "--provider",
+        "foundry"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "01 Hello (Foundry Local)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/01-HelloFoundry/bin/Debug/net10.0/HelloFoundry.dll",
+      "args": [
+        "--provider",
+        "local"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "02 Chat (Foundry Local)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/02-ChatConsole/bin/Debug/net10.0/ChatConsole.dll",
+      "args": [
+        "--provider",
+        "local"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "02 Chat (Foundry cloud)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/02-ChatConsole/bin/Debug/net10.0/ChatConsole.dll",
+      "args": [
+        "--provider",
+        "foundry"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "03 PromptLab (Foundry Local)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/03-PromptLab/bin/Debug/net10.0/PromptLab.dll",
+      "args": [
+        "--provider",
+        "local"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "03 PromptLab (Foundry cloud)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/03-PromptLab/bin/Debug/net10.0/PromptLab.dll",
+      "args": [
+        "--provider",
+        "foundry"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "02 Chat (Gemini API, gratis)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/02-ChatConsole/bin/Debug/net10.0/ChatConsole.dll",
+      "args": [
+        "--provider",
+        "gemini"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "02 Chat (GitHub Models, gratis)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/02-ChatConsole/bin/Debug/net10.0/ChatConsole.dll",
+      "args": [
+        "--provider",
+        "github"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "02 Chat (Groq, gratis)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/02-ChatConsole/bin/Debug/net10.0/ChatConsole.dll",
+      "args": [
+        "--provider",
+        "groq"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "03 PromptLab (Gemini API, gratis)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/03-PromptLab/bin/Debug/net10.0/PromptLab.dll",
+      "args": [
+        "--provider",
+        "gemini"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "05 AsistenSDM rag (GitHub Models)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/05-AsistenSdm/bin/Debug/net10.0/AsistenSdm.dll",
+      "args": [
+        "--provider",
+        "github",
+        "--mode",
+        "rag"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "05 AsistenSDM agen (GitHub Models)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/05-AsistenSdm/bin/Debug/net10.0/AsistenSdm.dll",
+      "args": [
+        "--provider",
+        "github",
+        "--mode",
+        "agen"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "05 AsistenSDM json (GitHub Models)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/05-AsistenSdm/bin/Debug/net10.0/AsistenSdm.dll",
+      "args": [
+        "--provider",
+        "github",
+        "--mode",
+        "json"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "05 AsistenSDM agen (Gemini)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/05-AsistenSdm/bin/Debug/net10.0/AsistenSdm.dll",
+      "args": [
+        "--provider",
+        "gemini",
+        "--mode",
+        "agen"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "05 AsistenSDM rag (Foundry Local)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/05-AsistenSdm/bin/Debug/net10.0/AsistenSdm.dll",
+      "args": [
+        "--provider",
+        "local",
+        "--mode",
+        "rag"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "05 AsistenSDM cari (tanpa LLM)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/05-AsistenSdm/bin/Debug/net10.0/AsistenSdm.dll",
+      "args": [
+        "--provider",
+        "local",
+        "--mode",
+        "cari"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    }
+  ]
+}

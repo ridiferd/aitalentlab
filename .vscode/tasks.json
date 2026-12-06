@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "command": "dotnet",
+      "type": "process",
+      "args": ["build", "${workspaceFolder}/KatetigamaAiLab.sln"],
+      "problemMatcher": "$msCompile",
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "foundry: status",
+      "type": "shell",
+      "command": "foundry service status",
+      "problemMatcher": []
+    },
+    {
+      "label": "foundry: run phi-4-mini",
+      "type": "shell",
+      "command": "foundry model run phi-4-mini",
+      "problemMatcher": []
+    }
+  ]
+}
